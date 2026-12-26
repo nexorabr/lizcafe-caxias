@@ -1,0 +1,121 @@
+<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
+<title>Liz Café | Cafeteria em Caxias do Sul</title><meta name="description" content="Liz Café, cafeteria no Centro de Caxias do Sul. Sanduíches, bolos e potes. Peça pelo WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lilita+One&family=Rubik:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="kit.css">
+<style>
+:root{--teal:#0f5f61;--noite:#0a4547;--lar:#f4893a;--larx:#b8480c;--creme:#fff6ea;--tijolo:#c9694a;--tx:#1d2b2b;--m:20px}
+*{box-sizing:border-box;margin:0}
+html,body{overflow-x:clip}html{scroll-behavior:smooth}
+body{font:400 17px/1.55 Rubik,sans-serif;color:var(--tx);background:var(--creme);padding-bottom:0}
+img{display:block;max-width:100%;height:auto}
+h1,h2,h3{font-family:"Lilita One",sans-serif;font-weight:400;line-height:1.02;letter-spacing:.01em}
+.w{padding:72px var(--m);max-width:1180px;margin:0 auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 26px;border-radius:6px;background:var(--lar);color:#2a1200;font-weight:700;text-decoration:none;border:2px solid #2a1200;box-shadow:4px 4px 0 #2a1200}
+.k{font:700 .78rem/1 Rubik;letter-spacing:.16em;text-transform:uppercase;margin-bottom:14px;display:block}
+/* topo */
+.top{background:var(--noite);color:#fff}
+.top .g{display:grid;grid-template-columns:minmax(0,1fr);max-width:1180px;margin:0 auto}
+.top .ph{aspect-ratio:4/4.4;overflow:hidden}.top .ph img{width:100%;height:100%;object-fit:cover;object-position:50% 40%}
+.top .tx{padding:36px var(--m) 56px}
+.top .k{color:#ffc58f}
+.top h1{font-size:clamp(3.2rem,15vw,6.4rem);margin-bottom:18px}
+.top h1 em{font-style:normal;color:var(--lar)}
+.top p{max-width:30em;color:#e4f2f1;margin-bottom:26px;font-size:1.08rem}
+.top .sel{display:inline-block;margin-top:26px;font-size:.95rem;color:#cfe8e6}
+@media(min-width:900px){.top .g{grid-template-columns:minmax(0,1fr) minmax(0,1fr);min-height:760px}.top .ph{aspect-ratio:auto;order:2}.top .tx{align-self:center;padding:60px var(--m)}.top{background:linear-gradient(90deg,var(--noite) 50%,var(--noite) 50%)}}
+.faixa{background:var(--lar);color:#2a1200;font:400 1.25rem/1.2 "Lilita One";padding:16px var(--m);text-align:center}
+/* vitrine */
+.vit h2,.sec h2{font-size:clamp(2.4rem,9vw,4rem);color:var(--teal);margin-bottom:12px}
+.vit .k{color:var(--larx)}
+.vit .intro{max-width:34em;margin-bottom:36px}
+.cards{display:grid;grid-template-columns:minmax(0,1fr);gap:34px}
+.card{background:#fff;border:2px solid var(--noite);box-shadow:6px 6px 0 var(--teal);border-radius:8px;overflow:hidden;min-width:0}
+.card .pic{aspect-ratio:4/5;background:#ddd}.card .pic img{width:100%;height:100%;object-fit:cover}
+.cb{padding:22px}.cb h3{font-size:1.9rem;color:var(--noite);margin-bottom:8px}.cb p{margin-bottom:18px}
+.ped{display:inline-flex;align-items:center;min-height:48px;padding:0 20px;background:var(--teal);color:#fff;font-weight:700;border-radius:6px;text-decoration:none}
+@media(min-width:760px){.cards{grid-template-columns:repeat(3,minmax(0,1fr))}}
+/* casa */
+.casa{background:var(--teal);color:#fff}
+.casa .k{color:#ffc58f}.casa h2{color:#fff}
+.casa p{max-width:32em;margin-bottom:28px;color:#e4f2f1}
+.casa .pic img{width:100%;border:3px solid #fff;border-radius:6px}
+/* frase */
+.fr{background:var(--creme);text-align:center}.fr p{font:400 clamp(2rem,8vw,3.6rem)/1.08 "Lilita One";color:var(--noite);max-width:16em;margin:0 auto}
+/* galeria */
+.gal{display:grid;grid-template-columns:minmax(0,1fr);gap:14px}
+.gal img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:6px;border:2px solid var(--noite)}
+@media(min-width:760px){.gal{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.sec .k{color:var(--larx)}
+/* depoimentos */
+.dep{background:var(--tijolo);color:#fff}.dep h2{color:#fff}.dep .k{color:#fff}
+.dg{display:grid;gap:22px;grid-template-columns:minmax(0,1fr);margin-top:24px}
+blockquote{background:var(--creme);color:var(--tx);padding:26px;border-radius:8px;border:2px solid #2a1200}
+blockquote p{margin-bottom:14px;white-space:pre-line}blockquote cite{font-style:normal;font-weight:700;color:var(--noite)}
+.st{color:#b8480c;letter-spacing:.2em;margin-bottom:8px}
+@media(min-width:760px){.dg{grid-template-columns:1fr 1fr}}
+/* pedido */
+.ped-s{background:var(--noite);color:#fff}.ped-s h2{color:#fff}.ped-s .k{color:#ffc58f}
+[data-pedido]{margin-top:22px;max-width:640px}
+[data-pedido] fieldset{border:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:18px}
+[data-pedido] legend{font-weight:700;margin-bottom:12px}
+[data-pedido] label:has(input[type=checkbox]){background:#fff;color:var(--tx);padding:12px 14px;border-radius:6px;border:2px solid transparent;display:flex;align-items:center}
+[data-pedido] label:has(input[type=checkbox]:checked){background:var(--lar);color:#2a1200;border-color:#fff;font-weight:700}
+[data-pedido] label:has(:focus-visible){outline:3px solid #fff;outline-offset:2px}
+[data-pedido] input[type=text]{border-radius:6px;border:2px solid #fff;padding:0 14px;margin:8px 0 18px;font-family:inherit}
+[data-pedido]>label[for]{display:block}
+[data-msg]{background:#083537;padding:16px;border-radius:6px;margin-bottom:18px;color:#e4f2f1}
+/* duvidas */
+details{border-bottom:2px solid var(--noite);padding:6px 0}summary{font-weight:700;font-size:1.1rem;color:var(--noite)}details p{padding:4px 0 16px;max-width:38em}
+/* horario */
+.hor{background:var(--lar);color:#2a1200}.hor h2{color:#2a1200}.hor .k{color:#2a1200}
+.hor ul{list-style:none;padding:0;margin:20px 0;max-width:460px}.hor li{display:flex;justify-content:space-between;gap:16px;padding:14px 0;border-bottom:2px solid #2a1200}
+.hor address{font-style:normal;font-size:1.1rem;margin-bottom:22px}
+.hor .btn{background:#2a1200;color:#fff;box-shadow:none}
+footer{background:#07292b;color:#cfe8e6;padding:28px var(--m) 110px;text-align:center;font-size:.9rem}
+.fx{position:fixed;left:16px;right:16px;bottom:16px;z-index:9;transform:translateY(170%);transition:transform .3s;}
+.fx.on{transform:none}.fx .btn{width:100%}
+@media(min-width:900px){.fx{left:auto;width:300px}footer{padding-bottom:40px}}
+</style></head><body>
+<header class="top"><div class="g">
+<div class="ph"><img src="img/sanduiche.jpg" alt="Sanduíche cortado ao meio, segurado na mão" width="880" height="1220"></div>
+<div class="tx"><span class="k" data-abre="0">Cafeteria · Centro de Caxias do Sul</span>
+<h1 data-abre="1">Liz <em>Café</em></h1>
+<p data-abre="2">Sanduíches, bolos e potes de sobremesa, feitos para a pausa do dia. Escolha aqui e peça direto no WhatsApp.</p>
+<div data-abre="3" data-cta-topo><a data-btn class="btn" href="https://wa.me/5554999904661?text=Oi%2C%20Liz%20Caf%C3%A9%21%20Vim%20pelo%20site%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener">Pedir no WhatsApp</a></div>
+<span class="sel" data-abre="4">Nota 4,5 no Google · 382 avaliações</span></div></div></header>
+<div class="faixa">Av. Júlio de Castilhos, 1.624 · Centro</div>
+<section class="vit"><div class="w"><span class="k">A vitrine</span><h2>O que sai da cozinha</h2><p class="intro">Fotos de pratos da casa. Toque em pedir e a conversa já abre com o item escolhido.</p><div class="cards"><article class="card" data-entra="foto"><div class="pic"><img src="img/sanduiches-fila.jpg" alt="Sanduíche no pão de forma" loading="lazy"></div><div class="cb"><h3>Sanduíche no pão de forma</h3><p>Cortado ao meio, com folhas, ovo e presunto à mostra.</p><a data-btn class="ped" href="https://wa.me/5554999904661?text=Oi%2C%20Liz%20Caf%C3%A9%21%20Vim%20pelo%20site%20e%20quero%20o%20sandu%C3%ADche%20no%20p%C3%A3o%20de%20forma.%20Qual%20o%20valor%20e%20como%20fa%C3%A7o%20para%20retirar%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article><article class="card" data-entra="foto"><div class="pic"><img src="img/t-b.jpg" alt="Sanduíche com queijo" loading="lazy"></div><div class="cb"><h3>Sanduíche com queijo</h3><p>Pão, carne, queijo e folhas à mostra.</p><a data-btn class="ped" href="https://wa.me/5554999904661?text=Oi%2C%20Liz%20Caf%C3%A9%21%20Vim%20pelo%20site%20e%20quero%20o%20sandu%C3%ADche%20com%20queijo.%20Qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article><article class="card" data-entra="foto"><div class="pic"><img src="img/bolo-nozes.jpg" alt="Bolo com nozes" loading="lazy"></div><div class="cb"><h3>Bolo com nozes</h3><p>Cobertura em bicos, nozes por cima e prato rendado.</p><a data-btn class="ped" href="https://wa.me/5554999904661?text=Oi%2C%20Liz%20Caf%C3%A9%21%20Vim%20pelo%20site%20e%20quero%20saber%20do%20bolo%20com%20nozes.%20Qual%20o%20valor%20e%20o%20tamanho%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article><article class="card" data-entra="foto"><div class="pic"><img src="img/bolo-morango.jpg" alt="Bolo com morangos" loading="lazy"></div><div class="cb"><h3>Bolo com morangos</h3><p>Chantilly, calda escura e morangos frescos no topo.</p><a data-btn class="ped" href="https://wa.me/5554999904661?text=Oi%2C%20Liz%20Caf%C3%A9%21%20Vim%20pelo%20site%20e%20quero%20saber%20do%20bolo%20com%20morangos.%20Qual%20o%20valor%20e%20o%20tamanho%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article><article class="card" data-entra="foto"><div class="pic"><img src="img/potes.jpg" alt="Potes em camadas" loading="lazy"></div><div class="cb"><h3>Potes em camadas</h3><p>Cremes e granola em copo para levar.</p><a data-btn class="ped" href="https://wa.me/5554999904661?text=Oi%2C%20Liz%20Caf%C3%A9%21%20Vim%20pelo%20site%20e%20quero%20saber%20dos%20potes%20em%20camadas.%20Quais%20sabores%20t%C3%AAm%20hoje%20e%20o%20valor%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article><article class="card" data-entra="foto"><div class="pic"><img src="img/t-c.jpg" alt="Sanduíche com ovo" loading="lazy"></div><div class="cb"><h3>Sanduíche com ovo</h3><p>Pão fatiado, ovo, folhas e frios.</p><a data-btn class="ped" href="https://wa.me/5554999904661?text=Oi%2C%20Liz%20Caf%C3%A9%21%20Vim%20pelo%20site%20e%20quero%20o%20sandu%C3%ADche%20com%20ovo.%20Qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article></div></div></section>
+<section class="casa"><div class="w"><span class="k">A casa</span><h2>Um canto para ficar</h2><p>Parede de tijolo, mesas com cadeiras coloridas e o azulejo turquesa da Liz. Passe por aqui, no Centro de Caxias.</p><div data-entra="foto"><div class="pic"><img src="img/casa.jpg" alt="Interior da Liz Café com parede de tijolo e mesas" loading="lazy" width="1400" height="518"></div></div></div></section>
+<section class="fr"><div class="w"><p data-palavras>Café, sanduíche e bolo na mesa. Simples assim.</p></div></section>
+<section class="sec"><div class="w"><span class="k">Galeria</span><h2>Mais da vitrine</h2><div class="gal"><img src="img/t-a.jpg" alt="Sanduíche recheado" loading="lazy"><img src="img/bolo-nozes-topo.jpg" alt="Bolo com nozes" loading="lazy"><img src="img/t-d.jpg" alt="Sanduíche com folhas" loading="lazy"><img src="img/bolo-morango-topo.jpg" alt="Bolo com morangos" loading="lazy"><img src="img/t-e.jpg" alt="Sanduíche com ovo e bacon" loading="lazy"><img src="img/pote-detalhe.jpg" alt="Pote em camadas" loading="lazy"><img src="img/sanduiche.jpg" alt="Sanduíche na mão" loading="lazy"><img src="img/t-f.jpg" alt="Sanduíche grelhado" loading="lazy"></div></div></section>
+<section class="dep"><div class="w"><span class="k">No Google</span><h2>Quem deu 5 estrelas</h2><div class="dg">
+<blockquote><div class="st" aria-hidden="true">★★★★★</div><p>Simplesmente delicioso a comida neste café. Ampla variedade. Atendimento muito bom e o ambiente bem especial.</p><cite>Fernanda B., no Google</cite></blockquote>
+<blockquote><div class="st" aria-hidden="true">★★★★★</div><p>Café Maravilhoso!
+Produtos fresquinhos ,atendentes atenciosas e sem falar na Piadina uma delícia…
+Tudo muito gostoso, ambiente limpo e aconchegante, super recomendo!♥️</p><cite>Tatiana S., no Google</cite></blockquote></div></div></section>
+<section class="ped-s"><div class="w"><span class="k">Monte o pedido</span><h2>O que vai hoje?</h2>
+<form data-pedido="5554999904661" data-oi="Oi, Liz Café! Vim pelo site e quero" data-verbo="pedir" data-vazio="fazer um pedido" data-fim="Quais os valores e o que tem hoje?">
+<fieldset><legend>Marque o que você quer</legend>
+<label><input type="checkbox" value="sanduíche no pão de forma" checked>Sanduíche</label><label><input type="checkbox" value="sanduíche com ovo">Sanduíche com ovo</label><label><input type="checkbox" value="bolo com nozes">Bolo com nozes</label><label><input type="checkbox" value="bolo com morangos">Bolo com morangos</label><label><input type="checkbox" value="potes em camadas">Potes em camadas</label><label><input type="checkbox" value="piadina">Piadina</label></fieldset>
+<label for="det">Algum detalhe? (opcional)</label><input id="det" type="text" maxlength="160" placeholder="Para quando, para quantas pessoas">
+<p data-msg aria-live="polite">Oi, Liz Café! Vim pelo site e quero fazer um pedido.</p>
+<a data-btn data-envia class="btn" href="https://wa.me/5554999904661" target="_blank" rel="noopener">Enviar no WhatsApp</a></form></div></section>
+<section class="sec"><div class="w"><span class="k">Dúvidas</span><h2>Antes de pedir</h2>
+<details><summary>Como faço o pedido?</summary><p>Marque os itens acima e toque em enviar. A conversa abre no WhatsApp da Liz Café com a mensagem pronta.</p></details>
+<details><summary>Quanto custa?</summary><p>Os valores são passados pelo WhatsApp, no momento do pedido.</p></details>
+<details><summary>Tem entrega?</summary><p>Pergunte no WhatsApp.</p></details>
+<details><summary>Qual o horário?</summary><p>De segunda a sexta, das 7h às 19h. Sábado, das 7h30 às 13h30. Domingo fechado.</p></details>
+<details><summary>Onde fica?</summary><p>Av. Júlio de Castilhos, 1.624, Centro, Caxias do Sul - RS.</p></details></div></section>
+<section class="hor"><div class="w"><span class="k">Horário e endereço</span><h2>Venha tomar um café</h2><ul><li><span>Segunda a sexta</span><b>07:00 às 19:00</b></li><li><span>Sábado</span><b>07:30 às 13:30</b></li><li><span>Domingo</span><b>Fechado</b></li></ul><address>Av. Júlio de Castilhos, 1.624<br>Centro, Caxias do Sul - RS</address><a data-btn class="btn" href="https://maps.google.com/?cid=13754362189566662191" target="_blank" rel="noopener">Ver no mapa</a></div></section>
+<footer>Liz Café · Caxias do Sul - RS</footer>
+<div class="fx" id="fx"><a data-btn class="btn" href="https://wa.me/5554999904661?text=Oi%2C%20Liz%20Caf%C3%A9%21%20Vim%20pelo%20site%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener">Pedir no WhatsApp</a></div>
+<script>addEventListener("scroll",()=>document.getElementById("fx").classList.toggle("on",scrollY>700),{passive:true})</script>
+<script src="kit.js" defer></script><!-- contador-nx --><script>(function(){if(window.__nx)return;window.__nx=1;try{if(/[?&]eu=1/.test(location.search))localStorage.nxEu=1;if(localStorage.nxEu||navigator.webdriver)return}catch(_){}
+var U='https://script.google.com/macros/s/AKfycbyFytInwyWP-kM-YPjTfCUeLyS7k-RDUWj7mnm_q9KVO40GN4NDI3y2jcAiJPwiyg-n/exec',s=location.pathname.split('/')[1]||location.hostname,t0=Date.now(),mx=0,id=Math.random().toString(36).slice(2,10),a=/Mobi|Android|iPhone/i.test(navigator.userAgent)?'celular':'pc',fim=0;
+function rol(){var h=document.documentElement;mx=Math.max(mx,Math.min(100,Math.round((scrollY+innerHeight)/Math.max(1,h.scrollHeight)*100)))}
+function env(e){var q='?s='+encodeURIComponent(s)+'&e='+e+'&t='+Math.round((Date.now()-t0)/1000)+'&r='+mx+'&id='+id+'&a='+a;try{if(!navigator.sendBeacon(U+q))throw 0}catch(_){try{fetch(U+q,{method:'POST',mode:'no-cors',keepalive:true})}catch(_){}}}
+addEventListener('scroll',rol,{passive:true});rol();env('abriu');
+function sai(){if(fim)return;fim=1;rol();env('saiu')}
+document.addEventListener('visibilitychange',function(){if(document.visibilityState==='hidden')sai();else fim=0});addEventListener('pagehide',sai)})();</script>
+</body></html>
